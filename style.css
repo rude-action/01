@@ -1,0 +1,249 @@
+#x-inspector-panel {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+
+    width: 380px;
+    max-height: 60vh;
+
+    background: #000000;
+    color: #ffffff;
+
+    z-index: 2147483647;
+
+    border-radius: 8px;
+
+    overflow: hidden;
+
+    font-family: Consolas, monospace;
+    font-size: 11px;
+
+    box-shadow:
+        0 2px 8px rgba(0,0,0,.35);
+}
+
+#x-inspector-title {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background: #1a1a1a;
+
+    padding: 8px 10px;
+
+    cursor: move;
+
+    user-select: none;
+
+    font-weight: bold;
+
+    font-size: 12px;
+}
+
+#x-help-toggle {
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    padding: 0 4px;
+}
+
+#x-help-toggle:hover {
+
+    opacity: .8;
+
+}
+
+#x-shortcuts {
+
+    display: none;
+
+    background: #2e2e2e;
+
+    padding: 8px;
+
+    line-height: 1.5;
+
+    white-space: pre-line;
+
+    border-bottom:
+        1px solid rgba(
+            255,
+            255,
+            255,
+            .25
+        );
+}
+
+#x-inspector-content {
+
+    padding: 8px;
+
+    overflow-y: auto;
+
+    max-height: calc(
+        60vh - 80px
+    );
+}
+
+#x-inspector-info {
+
+    white-space: pre-wrap;
+
+    word-break: break-word;
+
+    line-height: 1.25;
+
+    margin-bottom: 8px;
+}
+
+#x-inspector-buttons {
+
+    display: flex;
+
+    gap: 6px;
+
+    flex-wrap: wrap;
+}
+
+#x-inspector-buttons button {
+
+    border: none;
+
+    border-radius: 4px;
+
+    padding: 4px 8px;
+
+    min-width: 80px;
+
+    cursor: pointer;
+
+    font-size: 11px;
+
+    text-align: center;
+}
+
+#x-inspector-buttons button:hover {
+
+    opacity: .9;
+
+}
+
+#x-copy {
+
+    background: #2196f3;
+
+    color: white;
+}
+
+#x-save {
+
+    background: #43a047;
+
+    color: white;
+}
+
+#x-download {
+
+    background: #fb8c00;
+
+    color: white;
+}
+
+/* セレクタ検索ボックス */
+
+#x-search-box {
+
+    display: flex;
+
+    gap: 4px;
+
+    padding: 8px 8px 0 8px;
+}
+
+#x-search-input {
+
+    flex: 1;
+
+    border: 1px solid rgba(0,80,60,.4);
+
+    border-radius: 4px;
+
+    padding: 4px 6px;
+
+    font-family: Consolas, monospace;
+
+    font-size: 11px;
+
+    background: #ffffff;
+
+    color: #003328;
+
+    min-width: 0;
+}
+
+#x-search-button {
+
+    border: none;
+
+    border-radius: 4px;
+
+    padding: 4px 10px;
+
+    cursor: pointer;
+
+    font-size: 11px;
+
+    background: #00875a;
+
+    color: white;
+}
+
+#x-search-button:hover {
+
+    opacity: .9;
+}
+
+/* ポインター座標表示 */
+
+#x-coords {
+
+    padding: 6px 8px 0 8px;
+
+    font-weight: bold;
+
+    font-size: 11px;
+
+    background: #000000;
+
+    color: #ffffff;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+}
+
+/* 要素ハイライト */
+
+.x-highlight {
+
+    outline:
+        2px solid
+        rgba(
+            0,
+            150,
+            110,
+            .9
+        ) !important;
+
+    outline-offset:
+        0 !important;
+}
